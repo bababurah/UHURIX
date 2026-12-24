@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="assets/UHURIX-logo.png" width="800" alt="UHURIX Operating System">
+</p>
+
+<h1 align="center"> UHURIX OS</h1>
+
+<p align="center">
+  A 64-bit operating system built from scratch
+</p>
+
 # UHURIX OS
 
 UHURIX is a 64-bit hobby operating system developed

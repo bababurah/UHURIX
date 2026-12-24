@@ -13,6 +13,14 @@
 UHURIX is a 64-bit hobby operating system developed
 from scratch using C++ and x86-64 Assembly.
 
+## UHURIX Desktop
+
+<p align="center">
+  <img src="assets/screenshots/desktop.png"
+       width="900"
+       alt="UHURIX OS Desktop">
+</p>
+
 ## Features
 
 - 64-bit kernel

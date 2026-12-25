@@ -34,7 +34,7 @@ The original implementation was a 32-bit operating system, developed through exp
 ### UHURIX — The Early 32-bit Days (2017)
 
 <p align="center">
-  <img src="assets/screenshot/desktop32.png" width="900" alt="UHURIX original 32-bit desktop">
+  <img src="assets/screenshots/desktop32.png" width="900" alt="UHURIX original 32-bit desktop">
 </p>
 
 <p align="center">

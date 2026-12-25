@@ -13,6 +13,16 @@
 UHURIX is a 64-bit hobby operating system developed
 from scratch using C++ and x86-64 Assembly.
 
+## UHURIX Boot Screen
+
+<p align="center">
+  <img src="assets/screenshots/boot.png"
+       width="900"
+       alt="UHURIX OS Desktop">
+</p>
+
+
+
 ## UHURIX Desktop
 
 <p align="center">
@@ -20,6 +30,15 @@ from scratch using C++ and x86-64 Assembly.
        width="900"
        alt="UHURIX OS Desktop">
 </p>
+
+## UHURIX Doom
+
+<p align="center">
+  <img src="assets/screenshots/doom.png"
+       width="900"
+       alt="UHURIX OS Desktop">
+</p>
+
 
 ## Features
 

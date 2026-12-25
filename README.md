@@ -1,3 +1,4 @@
+ 
 <p align="center">
   <img src="assets/UHURIX-logo.png" width="800" alt="UHURIX Operating System">
 </p>
@@ -28,7 +29,17 @@ UHURIX is under active development, with a continuing focus on performance, stab
 
 The UHURIX journey began on **November 21, 2017**, with a simple ambition: to understand how an operating system works by building one from the ground up.
 
-The original implementation was a 32-bit operating system, developed through experimentation, research and a growing interest in low-level programming. The early stages focused on booting the kernel, understanding the processor architecture, managing memory and developing basic hardware interfaces.
+The original implementation was a 32-bit operating system, developed through experimentation, research and a growing interest in low-level programming. The early stages focused on booting the kernel, understanding processor architecture, managing memory and developing basic hardware interfaces.
+
+### UHURIX — The Early 32-bit Days (2017)
+
+<p align="center">
+  <img src="assets/screenshot/desktop32.png" width="900" alt="UHURIX original 32-bit desktop">
+</p>
+
+<p align="center">
+  <em>An early glimpse of UHURIX during its original 32-bit development — the beginning of a journey that continues today.</em>
+</p>
 
 As the project grew, so did its ambitions. The architecture gradually evolved from 32-bit to 64-bit, introducing modern C++, more structured design patterns, virtual memory management, multitasking and a graphical desktop environment.
 
@@ -200,6 +211,8 @@ UHURIX/
 │       ├── boot.png
 │       ├── desktop.png
 │       └── doom.png
+├── screenshot/
+│   └── desktop32.png
 ├── boot/
 ├── kernel/
 ├── include/
@@ -216,7 +229,8 @@ UHURIX/
 
 | Directory | Purpose |
 | :--- | :--- |
-| `assets/` | Project logo and screenshots |
+| `assets/` | Project logo and current screenshots |
+| `screenshot/` | Historical screenshots of early UHURIX development |
 | `boot/` | Multiboot2, Multiboot1 and BIOS bootsector assembly |
 | `kernel/` | 64-bit kernel implementation |
 | `include/` | Kernel and shared header files |
@@ -655,3 +669,4 @@ Third-party components retain their respective licenses.
 <p align="center">
   Built from scratch. Evolving through experimentation, learning and engineering.
 </p>
+
